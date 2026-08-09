@@ -1,1 +1,51 @@
-:root{--ink:#171a1f;--muted:#626872;--line:#dfe2e4;--paper:#fcfcfa;--accent:#e7502e;--soft:#f1f2ee}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Manrope,"Noto Sans SC",sans-serif;line-height:1.65}.site-header{height:76px;display:flex;align-items:center;justify-content:space-between;max-width:1180px;margin:auto;padding:0 28px;border-bottom:1px solid var(--line)}.brand,.mono,.section-index,.eyebrow,.pub-year,.project-number{font-family:"DM Mono",monospace;letter-spacing:.05em}.brand{font-size:15px;font-weight:500;text-decoration:none;color:var(--ink)}.brand span{color:var(--accent)}nav{display:flex;gap:28px}nav a,footer a{color:var(--muted);font-size:13px;text-decoration:none}nav a:hover,footer a:hover,.project a:hover{color:var(--accent)}.language-toggle{border:1px solid var(--ink);background:transparent;border-radius:100%;width:34px;height:34px;color:var(--ink);cursor:pointer;font:500 13px "DM Mono",monospace}.section-shell{max-width:1180px;margin:auto;padding:100px 28px}.hero{min-height:618px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(250px,.6fr);align-items:center;gap:80px}.eyebrow,.section-index{font-size:11px;color:var(--accent);font-weight:500;margin:0 0 24px}.hero h1{font-size:clamp(64px,10vw,132px);letter-spacing:-.075em;line-height:.88;margin:0 0 32px;font-weight:800}.hero h1 em{font-family:Georgia,"Noto Serif SC",serif;font-weight:400}.hero h1 span{display:block;font-family:"Noto Sans SC",sans-serif;font-weight:500;font-size:.28em;letter-spacing:.02em;margin:22px 0 0;color:var(--muted)}.lead{max-width:620px;font-size:18px;line-height:1.8;color:#4b515b}.hero-actions{display:flex;gap:12px;margin-top:32px}.button{font-size:13px;text-decoration:none;padding:11px 18px;border-radius:2px}.primary{background:var(--ink);color:white}.quiet{color:var(--ink);border:1px solid var(--line)}.identity-card{align-self:center;border-top:2px solid var(--ink);padding-top:20px}.monogram{font-size:76px;font-weight:500;letter-spacing:-.1em;line-height:1}.identity-meta{margin-top:34px}.identity-meta p{font-size:13px;color:var(--muted);margin:0 0 20px}.identity-meta p:first-child{font-size:10px;color:var(--accent)}.identity-meta strong{color:var(--ink);font-size:11px;text-transform:uppercase;letter-spacing:.06em}.split-section,.honors-section{display:grid;grid-template-columns:1fr 1.7fr;gap:80px;border-top:1px solid var(--line)}h2{font-size:36px;line-height:1.15;letter-spacing:-.045em;margin:0}.prose>p{margin:0;max-width:720px;font-size:17px;color:#3e444d}.timeline{list-style:none;padding:0;margin:40px 0}.timeline li{display:grid;grid-template-columns:140px 1fr;border-top:1px solid var(--line);padding:16px 0;font-size:14px}.timeline li>span,.pub-year,.project-number{font-size:11px;color:var(--muted)}.tag-list{display:flex;flex-wrap:wrap;gap:8px}.tag-list span{border:1px solid var(--line);padding:5px 10px;border-radius:99px;font-size:12px;color:var(--muted)}.publication-section,.project-section{border-top:1px solid var(--line)}.section-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:36px}.section-heading>p{color:var(--muted);font-size:13px;margin:0}.publication-list{list-style:none;padding:0;margin:0}.publication-list li{display:grid;grid-template-columns:90px 1fr;border-top:1px solid var(--line);padding:24px 0}.publication-list h3{font-size:18px;line-height:1.4;letter-spacing:-.025em;margin:0 0 8px;font-weight:700}.publication-list p{margin:3px 0;font-size:13px;color:var(--muted)}.publication-list .venue{color:var(--accent);font-size:12px}.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}.project{background:var(--paper);padding:30px;min-height:285px;display:flex;flex-direction:column}.project.featured{background:var(--ink);color:white}.project-number{margin:0;color:var(--accent)}.project h3{font-size:24px;letter-spacing:-.035em;margin:35px 0 12px}.project p:not(.project-number){font-size:14px;color:var(--muted);margin:0}.project.featured p:not(.project-number){color:#b7bdc4}.project a{font-size:13px;color:inherit;margin-top:auto;padding-top:25px;text-decoration:none}.honors-content{max-width:720px}.award-list{list-style:none;padding:0;margin:0}.award-list li{display:grid;grid-template-columns:75px 1fr;border-top:1px solid var(--line);padding:15px 0}.award-list span{font:11px "DM Mono",monospace;color:var(--accent)}.award-list p{margin:0;font-size:14px}.patent-note{font-size:14px;color:var(--muted);margin-top:28px}footer{max-width:1180px;margin:auto;padding:28px;border-top:1px solid var(--line);display:flex;justify-content:space-between;font:12px "DM Mono",monospace;color:var(--muted)}footer p{margin:0}footer div{display:flex;gap:20px}@media(max-width:720px){.site-header{height:64px;padding:0 18px}nav{display:none}.section-shell{padding:65px 18px}.hero{min-height:auto;grid-template-columns:1fr;gap:45px}.hero h1{font-size:68px}.lead{font-size:16px}.identity-card{max-width:360px}.split-section,.honors-section{grid-template-columns:1fr;gap:32px}.section-heading{display:block}.section-heading>p{margin-top:16px}.publication-list li{grid-template-columns:1fr;gap:8px}.project-grid{grid-template-columns:1fr}.project{min-height:230px}.timeline li{grid-template-columns:105px 1fr}.award-list li{grid-template-columns:55px 1fr}footer{padding:24px 18px}}
+:root { --ink: #20242a; --muted: #65707b; --line: #d9dee3; --paper: #fff; --wash: #f5f7f8; --accent: #2d5b86; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.75 "Noto Sans SC", Arial, sans-serif; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.site-header { border-bottom: 1px solid var(--line); background: #fff; position: sticky; top: 0; z-index: 2; }
+.header-inner { max-width: 1160px; min-height: 64px; margin: auto; padding: 0 28px; display: flex; align-items: center; gap: 28px; }
+.brand { color: var(--ink); font: 600 20px/1 "Source Serif 4", Georgia, serif; white-space: nowrap; }
+.brand span, h1 span { color: var(--muted); font: 500 13px/1.1 "Noto Sans SC", sans-serif; margin-left: 6px; }
+nav { margin-left: auto; display: flex; gap: 22px; }
+nav a, .language-toggle { color: #4b5661; font-size: 13px; }
+.language-toggle { border: 1px solid var(--line); background: #fff; padding: 5px 8px; cursor: pointer; border-radius: 2px; }
+.page-shell { max-width: 1160px; margin: 0 auto; padding: 52px 28px 32px; display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 72px; }
+.profile-sidebar { align-self: start; position: sticky; top: 106px; }
+.profile-mark { width: 64px; height: 64px; display: grid; place-items: center; background: var(--wash); color: var(--accent); border: 1px solid var(--line); font: 600 24px "Source Serif 4", Georgia, serif; }
+h1, h2, h3 { font-family: "Source Serif 4", Georgia, serif; color: #17212b; }
+h1 { font-size: 31px; line-height: 1.2; margin: 20px 0 8px; }
+h1 span { display: block; margin: 8px 0 0; font-size: 15px; }
+.role { margin: 0 0 6px; color: #303a43; font-weight: 600; line-height: 1.55; }
+.department { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.7; }
+.contact-list { list-style: none; padding: 20px 0 0; margin: 24px 0 0; border-top: 1px solid var(--line); }
+.contact-list li { display: grid; grid-template-columns: 68px 1fr; gap: 8px; padding: 5px 0; font-size: 13px; overflow-wrap: anywhere; }
+.contact-list span { color: var(--muted); }
+.content-column { min-width: 0; }
+.content-section { padding: 0 0 46px; margin: 0 0 46px; border-bottom: 1px solid var(--line); }
+.section-label { margin: 0 0 13px; color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.intro-section h2 { max-width: 720px; margin: 0 0 20px; font-size: clamp(30px, 4vw, 42px); line-height: 1.2; letter-spacing: -.02em; }
+.intro-section > p:not(.section-label) { margin: 0; max-width: 770px; font-size: 16px; color: #3d4751; }
+.research-interests { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+.research-interests span { border: 1px solid var(--line); background: var(--wash); padding: 3px 10px; color: #43515e; font-size: 12px; }
+.timeline article { display: grid; grid-template-columns: 150px 1fr; gap: 22px; padding: 16px 0; border-top: 1px solid var(--line); }
+.timeline article:last-child { border-bottom: 1px solid var(--line); }
+.timeline time, .publication-list > li > span, .honor-list time { color: var(--muted); font-size: 13px; }
+.timeline h3, .project-list h3 { margin: 0 0 2px; font-size: 19px; line-height: 1.35; }
+.timeline p, .project-list p { margin: 0; color: #53606b; }
+.publication-list { list-style: none; margin: 0; padding: 0; }
+.publication-list li { display: grid; grid-template-columns: 64px 1fr; gap: 18px; padding: 19px 0; border-top: 1px solid var(--line); }
+.publication-list li:last-child { border-bottom: 1px solid var(--line); }
+.publication-list h3 { margin: 0 0 5px; font-size: 18px; line-height: 1.38; }
+.publication-list p { margin: 0; color: #4d5862; font-size: 13px; }
+.publication-list em { display: block; margin-top: 5px; color: var(--accent); font-size: 13px; font-style: normal; }
+.project-list article { padding: 18px 0; border-top: 1px solid var(--line); }
+.project-list article:last-child { border-bottom: 1px solid var(--line); }
+.project-list h3 a { font: 12px "Noto Sans SC", sans-serif; margin-left: 6px; }
+.honor-list { list-style: none; padding: 0; margin: 0; }
+.honor-list li { display: grid; grid-template-columns: 64px 1fr; gap: 18px; padding: 14px 0; border-top: 1px solid var(--line); }
+.honor-list li:last-child { border-bottom: 1px solid var(--line); }
+.note { margin: 16px 0 0; color: var(--muted); font-size: 14px; }
+footer { display: flex; justify-content: space-between; color: var(--muted); font-size: 12px; padding-bottom: 8px; }
+@media (max-width: 760px) { .header-inner { min-height: 58px; padding: 0 18px; } nav { display: none; } .page-shell { display: block; padding: 32px 18px 24px; } .profile-sidebar { position: static; padding-bottom: 36px; } .content-section { margin-bottom: 34px; padding-bottom: 34px; } .timeline article { grid-template-columns: 110px 1fr; gap: 12px; } .publication-list li { grid-template-columns: 1fr; gap: 5px; } footer { flex-direction: column; gap: 4px; } }
